@@ -87,7 +87,6 @@ func ResourceSchema(ctx context.Context) schema.Schema {
 						"URI",
 					),
 				},
-				PlanModifiers: []planmodifier.String{stringplanmodifier.RequiresReplace()},
 			},
 			"data": schema.SingleNestedAttribute{
 				Description: "Components of a CAA record.",
